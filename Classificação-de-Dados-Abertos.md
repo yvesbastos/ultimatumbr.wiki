@@ -3,6 +3,8 @@
 
 Para medir a qualidade dos datasets que estaremos trabalhando, vamos adotar a escala porposta por Seiji Isotani e Ig Ibert Bittencourt em [Dados Abertos Conectados](http://ceweb.br/livros/dados-abertos-conectados/). 
 
+![](http://ceweb.br/livros/dados-abertos-conectados/assets/img/svg/image18.svg)
+
 ### 1 estrela 
 
 De fácil visualização apenas por pessoas. Algoritmos/scripts não conseguem acessar de forma confiável. Formatos proprietários e fechados são utilizados. 
@@ -30,5 +32,3 @@ Formato aberto e utilizando URIs: a linguagem é padronizada
 ### 5 estrelas
 
 Dados abertos, com linguagem padronizada e relacionados a outros dados na internet.
-
-![](http://ceweb.br/livros/dados-abertos-conectados/assets/img/svg/image18.svg)
