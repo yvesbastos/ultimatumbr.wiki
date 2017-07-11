@@ -13,7 +13,7 @@ De fácil visualização apenas por pessoas. Algoritmos/scripts não conseguem a
 
 Dado sob licença aberta. Formato fechado, mas semiestruturado. 
     
-    planilha excel
+    xls
 
 ### 3 estrelas
 
