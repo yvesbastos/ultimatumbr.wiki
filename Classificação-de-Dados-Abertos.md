@@ -19,7 +19,7 @@ Dado sob licença aberta. Formato fechado, mas semiestruturado.
 
 Formatos abertos e não proprietários
     
-    csv, xml
+    csv, xml, json
 
 ### 4 estrelas
 
