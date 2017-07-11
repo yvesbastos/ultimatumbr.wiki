@@ -12,6 +12,7 @@ De fácil visualização apenas por pessoas. Algoritmos/scripts não conseguem a
 ### 2 estrelas
 
 Dado sob licença aberta. Formato fechado, mas semiestruturado. 
+    
     planilha excel
 
 ### 3 estrelas
