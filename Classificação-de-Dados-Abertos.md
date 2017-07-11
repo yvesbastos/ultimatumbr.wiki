@@ -30,3 +30,5 @@ Formato aberto e utilizando URIs: a linguagem é padronizada
 ### 5 estrelas
 
 Dados abertos, com linguagem padronizada e relacionados a outros dados na internet.
+
+![](http://ceweb.br/livros/dados-abertos-conectados/assets/img/svg/image18.svg)
